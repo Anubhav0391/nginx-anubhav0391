@@ -3,7 +3,7 @@ services:
   app:
     build: ./app
     environment:
-      PORT: "5000"
+      PORT: "5050"
     # No ports here. Only Nginx can reach the app.
   nginx:
     image: nginx:1.27-alpine
